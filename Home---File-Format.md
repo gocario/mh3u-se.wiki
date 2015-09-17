@@ -113,7 +113,7 @@ Equipment box
 | 0x5    | 1    | First Skill's value       |
 | 0x6    | 1    | Second Skill's identifier |
 | 0x7    | 1    | Second Skill's value      |
-| 0x8    | 1    | First Jewel's identifier  |
+| 0x8    | 2    | First Jewel's identifier  |
 | 0xa    | 2    | Second Jewel's identifier |
 | 0xc    | 2    | Third Jewel's identifier  |
 | 0xe    | 2    | *foo8*         |
