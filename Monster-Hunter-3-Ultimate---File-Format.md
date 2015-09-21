@@ -83,9 +83,9 @@ Equipment box
 | 0x2    | 2    | Identifier     |
 | 0x4    | 2    | *foo3*         |
 | 0x6    | 2    | *foo4*         |
-| 0x8    | 2    | *foo5*         |
-| 0xa    | 2    | *foo6*         |
-| 0xc    | 2    | *foo7*         |
+| 0x8    | 2    | First Jewel's identifier  |
+| 0xa    | 2    | Second Jewel's identifier |
+| 0xc    | 2    | Third Jewel's identifier  |
 | 0xe    | 2    | *foo8*         |
 
 ## Armor
@@ -95,8 +95,10 @@ Equipment box
 | 0x0    | 1    | Equipment type |
 | 0x1    | 1    | Upgrade level  |
 | 0x2    | 2    | Identifier     |
-| 0x4    | 2    | *foo3*         |
-| 0x6    | 2    | *foo4*         |
+| 0x4    | 1    | *foo31*        |
+| 0x5    | 1    | Blue C-Comp.   |
+| 0x6    | 1    | Green C-Comp.  |
+| 0x7    | 1    | Red C-Comp.    |
 | 0x8    | 2    | First Jewel's identifier  |
 | 0xa    | 2    | Second Jewel's identifier |
 | 0xc    | 2    | Third Jewel's identifier  |
@@ -107,12 +109,28 @@ Equipment box
 | Offset | Size | Description    |
 | ------ | ---- | -------------- |
 | 0x0    | 1    | Equipment type |
-| 0x1    | 1    | *foo12*        |
+| 0x1    | 1    | Slots Count    |
 | 0x2    | 2    | Identifier     |
 | 0x4    | 1    | First Skill's identifier  |
 | 0x5    | 1    | First Skill's value       |
 | 0x6    | 1    | Second Skill's identifier |
 | 0x7    | 1    | Second Skill's value      |
+| 0x8    | 2    | First Jewel's identifier  |
+| 0xa    | 2    | Second Jewel's identifier |
+| 0xc    | 2    | Third Jewel's identifier  |
+| 0xe    | 2    | *foo8*         |
+
+## Weapon
+
+| Offset | Size | Description    |
+| ------ | ---- | -------------- |
+| 0x0    | 1    | Equipment type |
+| 0x1    | 1    | Upgrade level  |
+| 0x2    | 2    | Identifier     |
+| 0x4    | 1    | *foo31*        |
+| 0x5    | 1    | Blue Color     |
+| 0x6    | 1    | Green Color    |
+| 0x7    | 1    | Red Color      |
 | 0x8    | 2    | First Jewel's identifier  |
 | 0xa    | 2    | Second Jewel's identifier |
 | 0xc    | 2    | Third Jewel's identifier  |
